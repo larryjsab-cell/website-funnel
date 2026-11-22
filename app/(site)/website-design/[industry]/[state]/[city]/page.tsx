@@ -91,7 +91,7 @@ export default async function CityLocationPage({ params }: Params) {
         "@type": "Service",
         "@id": `${absolute(path)}#service`,
         name: `Website design for ${industry.plural} in ${place}`,
-        serviceType: "Website design",
+        serviceType: `Website design for ${industry.plural}`,
         audience: { "@type": "BusinessAudience", audienceType: industry.plural },
         provider: { "@id": businessId },
         areaServed: {
@@ -132,7 +132,7 @@ export default async function CityLocationPage({ params }: Params) {
         />
 
         <Container className="grid gap-12 py-12 md:py-16">
-          <Block id="local" title={`Getting found by customers in ${page.city_name}`}>
+          <Block id="local" title={`${industry.label} website design and local SEO in ${page.city_name}`}>
             <div className="grid gap-8 lg:grid-cols-12 lg:items-start">
               <div className="grid max-w-measure gap-4 text-lg lg:col-span-7">
                 <p>{page.city_context}</p>
@@ -163,7 +163,7 @@ export default async function CityLocationPage({ params }: Params) {
             </div>
           </Block>
 
-          <Block id="includes" title={`What a ${industry.singular} website in ${page.city_name} should include`}>
+          <Block id="includes" title={`What your ${industry.singular} website in ${page.city_name} should include`}>
             <IncludesList items={splitList(page.site_includes)} />
             <p className="mt-6 max-w-measure text-base">
               Every plan includes a professional, mobile-friendly site with SEO and analytics. Growth adds business automations, custom dashboards and traffic

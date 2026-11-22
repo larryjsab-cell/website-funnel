@@ -98,7 +98,7 @@ export default async function StateLocationPage({ params }: Params) {
         <Container className="grid gap-12 py-12 md:py-16">
           <Block
             id="cities"
-            title={`Find your city in ${page.state_name}`}
+            title={`${industry.label} website design in your ${page.state_name} city`}
             // The stored sentence has the bare count ("1081"); show it with a comma.
             lead={page.state_context.replace(String(page.city_count), page.city_count.toLocaleString("en-US"))}
           >
@@ -108,7 +108,7 @@ export default async function StateLocationPage({ params }: Params) {
             />
           </Block>
 
-          <Block id="includes" title={`What a ${industry.singular} website should include`}>
+          <Block id="includes" title={`What your ${industry.singular} website should include`}>
             <IncludesList items={industry.site_includes} />
           </Block>
 
