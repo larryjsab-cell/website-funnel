@@ -48,7 +48,7 @@ export function SiteFooter() {
         <nav aria-label="Popular guides" className="md:col-span-6 lg:col-span-3">
           <h2 className="font-display text-sm font-bold display-ui">Popular guides</h2>
           <ul className="mt-3 grid gap-3 font-display text-sm">
-            {[...site.guides, ...(locationsEnabled() ? [{ href: site.locations.path, label: site.locations.label }] : [])].map((g) => (
+            {[...site.guides, ...(locationsEnabled() ? site.locations.links : [])].map((g) => (
               <li key={g.href}>
                 <Link href={g.href} prefetch={false} className={`${linkClass} leading-snug`}>
                   {g.label}

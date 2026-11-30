@@ -240,7 +240,15 @@
   "social": [],
   "locations": {
     "enabled": true,
-    "path": "/website-design",
-    "label": "Websites by industry and city"
+    "links": [
+      {
+        "href": "/website-design",
+        "label": "Website design by city"
+      },
+      {
+        "href": "/business-automation",
+        "label": "Business automation by city"
+      }
+    ]
   }
 }
